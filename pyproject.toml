@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exppy"
+version = "0.1.0"
+description = "Read .exp recordings (SlipAnalysis v1, SnooPy v2/v3): signals and events"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+mat = ["scipy", "h5py"]
+pandas = ["pandas"]
+test = ["pytest", "scipy", "pandas"]
+
+[tool.setuptools]
+packages = ["exppy"]
